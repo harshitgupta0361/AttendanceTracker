@@ -1,0 +1,98 @@
+
+body{
+    border: 3px solid black;
+    border-radius: 5px;
+    place-self: center;
+    width: fit-content;
+    padding: 10px;
+    
+
+}
+.cc .b1{
+    background-color: rgb(206, 250, 255) ;
+}
+button{
+    cursor: pointer;
+}
+.header1{
+    gap: 10px;
+    display: flex;
+    height: auto;
+    width: auto;
+    align-items: center;
+    padding: 8px;
+}
+.header1 h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    margin: 0;
+}
+.header1 .r1{
+    display: flex;
+    align-content: center;
+    padding: 5px;
+    gap: 4px;
+}
+.sub-box .att{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.sub-box .att .bb1{
+    background-color: rgb(95, 255, 95);
+
+}
+.sub-box .att .bb2{
+    background-color: rgb(248, 135, 135);
+
+}
+.sub-box .att .bb3{
+    background-color: rgb(79, 87, 250);
+
+}
+.sub-box .att button{
+    border-radius: 12px;
+}
+.sub-box{
+    background-color: rgb(206, 250, 255);
+    font-weight: bold;
+}
+.cc2{
+    display: grid;
+    padding-top: 10px;
+    padding-right: 12px;
+    gap: 8px;
+    grid-template-columns: repeat(4,4fr);
+}
+.cc .b1{
+    width: 80px;
+}
+.cc{
+    /* padding-left: 15px; */
+    /* padding: 10px; */
+}
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+.f{
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.total{
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding-left: 10px;
+    background-color: rgb(254, 254, 138);
+}
+.bunk{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+      
+    
